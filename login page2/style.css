@@ -1,0 +1,141 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#e6d6ec,#f3e9f7);
+}
+
+.container{
+    width:900px;
+    background:#fff;
+    border-radius:15px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.1);
+    display:flex;
+    padding:40px;
+}
+
+
+.left{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.left img{
+    width:100%;
+    max-width:350px;
+}
+
+
+.right{
+    flex:1;
+    padding-left:40px;
+}
+
+.right h2{
+    color:#a029a0;
+    margin-bottom:25px;
+}
+
+
+.input-box{
+    width:100%;
+    margin-bottom:20px;
+}
+
+.input-box input,
+.input-box textarea{
+    width:100%;
+    padding:15px;
+    border:none;
+    outline:none;
+    background:#f3e9f7;
+    border-radius:8px;
+    font-size:14px;
+}
+
+.input-box textarea{
+    resize:none;
+    height:120px;
+}
+
+/* Button */
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    background:linear-gradient(90deg,#c135c1,#8e2de2);
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    opacity:0.85;
+}
+
+.corner-btn {
+    position: fixed;
+    bottom: 40px;
+    right: 20px;   /* Change to left:20px; for bottom-left */
+
+    padding: 14px 24px;
+    background: linear-gradient(135deg, #ff4b2b, #ff416c);
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 50px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+  }
+
+  .corner-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+  }
+
+  .corner-btn:active {
+    transform: scale(0.95);
+  } 
+
+
+  
+
+.corner-btnn {
+    position: fixed;
+    bottom: 40px;
+   
+    left: 20px;
+
+    padding: 14px 24px;
+    background: linear-gradient(135deg, #ff4b2b, #ff416c);
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 50px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+  }
+
+  .corner-btnn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+  }
+
+  .corner-btnn:active {
+    transform: scale(0.95);
+  }

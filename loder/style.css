@@ -1,0 +1,115 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#141e30,#243b55);
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.loader-container{
+    text-align:center;
+}
+
+
+.loader{
+    width:80px;
+    height:80px;
+    border:8px solid rgba(255,255,255,0.2);
+    border-top:8px solid #00f2ff;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+    margin:0 auto 20px;
+}
+
+
+@keyframes spin{
+    0%{ transform:rotate(0deg); }
+    100%{ transform:rotate(360deg); }
+}
+
+
+.loading-text{
+    color:white;
+    font-size:20px;
+    letter-spacing:2px;
+}
+
+
+.loading-text span{
+    animation:blink 1.5s infinite;
+}
+
+.loading-text span:nth-child(2){
+    animation-delay:0.2s;
+}
+.loading-text span:nth-child(3){
+    animation-delay:0.4s;
+}
+
+@keyframes blink{
+    0%{opacity:0;}
+    50%{opacity:1;}
+    100%{opacity:0;}
+}
+
+
+.corner-btn {
+    position: fixed;
+    bottom: 40px;
+    right: 20px;   /* Change to left:20px; for bottom-left */
+
+    padding: 14px 24px;
+    background: linear-gradient(135deg, #ff4b2b, #ff416c);
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 50px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+  }
+
+  .corner-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+  }
+
+  .corner-btn:active {
+    transform: scale(0.95);
+  } 
+
+
+  
+
+.corner-btnn {
+    position: fixed;
+    bottom: 40px;
+   
+    left: 20px;
+
+    padding: 14px 24px;
+    background: linear-gradient(135deg, #ff4b2b, #ff416c);
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 50px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+  }
+
+  .corner-btnn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+  }
+
+  .corner-btnn:active {
+    transform: scale(0.95);
+  }
